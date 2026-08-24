@@ -214,3 +214,7 @@ You can use any popular training framework to train your model like [llama-facto
 
 ## Acknowledgement
 We thank Koala NN, TCLV and OMEN for their valuable feedback and suggestions! 🤗🤗🤗
+
+**License**
+
+The license for this dataset is odc-by.
